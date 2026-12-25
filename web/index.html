@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Bluepencil</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#sheet">Skip to the task</a>
+<header class="desk">
+  <div class="brand"><img src="/icon.svg" alt="" width="28" height="28"><h1>Bluepencil</h1></div>
+  <button id="new" class="primary" type="button" title="New task (N)">New task</button>
+  <nav id="list" aria-label="Tasks"></nav>
+  <p id="offline" class="offline" role="status" hidden>Bluepencil is not running. Start it again in the terminal.</p>
+  <button id="notify" class="quiet" type="button" hidden>Tell me when a task needs me</button>
+</header>
+<main id="sheet" class="sheet" tabindex="-1"></main>
+<p id="live" class="unseen" role="status"></p>
+
+<dialog id="confirm" aria-labelledby="confirm-title">
+  <h2 id="confirm-title">Delete this task?</h2>
+  <p>This deletes the agent's copy and its log. Your project stays as it is, but an approval of this task can no longer be undone.</p>
+  <form method="dialog" class="row">
+    <button value="keep" autofocus>Keep it</button>
+    <button value="delete" class="warn">Delete task</button>
+  </form>
+</dialog>
+<noscript>Bluepencil needs JavaScript.</noscript>
+</body>
+</html>

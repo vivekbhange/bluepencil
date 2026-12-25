@@ -1,0 +1,22 @@
+{
+  "name": "bluepencil",
+  "version": "0.1.0",
+  "description": "Hand a task to an AI coding agent. It works on a copy of your project, asks before risky steps, and nothing reaches your files until you approve it.",
+  "type": "module",
+  "bin": { "bluepencil": "bin/bluepencil.js" },
+  "files": ["bin", "src", "web", "README.md", "LICENSE", "SECURITY.md"],
+  "scripts": {
+    "start": "node bin/bluepencil.js",
+    "demo": "node bin/bluepencil.js --demo",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "homepage": "https://vivekbhange.tech/projects/bluepencil/",
+  "repository": "github:vivekbhange/bluepencil",
+  "author": "Vivek Bhange (https://vivekbhange.tech)",
+  "keywords": ["ai-agents", "claude-code", "coding-agent", "human-in-the-loop", "code-review", "windows"],
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.358"
+  }
+}
